@@ -24,6 +24,7 @@ export const wall: WallItem[] = [
   { title: 'Kung Fu Panda — There is no secret ingredient. To make something special, you just have to believe it’s special', files: ['screen/kung-fu-panda-there-is-no-secret-ingredient'] },
   { title: 'The most we want is what the most we can’t have', files: ['screen/the-most-we-want-is-what-we-cant-have'] },
   { title: 'The Office — I wish there was a way to know you’re in the good old days before you’ve actually left them', files: ['screen/the-office-andy-good-old-days'] },
+  { title: 'I wonder if the sad I’d be without you would be less than the sad I get from being with you', files: ['screen/i-wonder-if-the-sad-id-be-without-you'] },
   { title: 'René Magritte — The Son of Man', files: ['art/magritte-the-son-of-man-1964'] },
   { title: 'Hand reaching a hand of fire', files: ['art/human-hand-reaching-hand-of-fire-painting'] },
   { title: 'Mujhe woh ishara hi nahi mila', files: ['memes/shinchan-mujhe-woh-ishara-hi-nahi-mila'] },

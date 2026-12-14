@@ -16,14 +16,6 @@ export const wall: WallItem[] = [
   { title: 'The trolley problem', files: ['philosophy/trolley-problem-diagram'] },
   { title: 'Travis Scott — UTOPIA', files: ['music/travis-scott-utopia-album-cover-2023'] },
   { title: 'Hunter × Hunter', files: ['screen/hunter-x-hunter-gon-and-killua-dodgeball-art'] },
-  {
-    title: 'Karm karo, fal ki chinta mat karo',
-    files: [
-      'philosophy/karm-karo-krishna-karma-sermon-to-arjun-kangra-c1800--option-1',
-      'philosophy/karm-karo-krishna-arjuna-chariot-album-painting--option-2',
-      'philosophy/karm-karo-gita-upadesh-kashmir-school--option-3',
-    ],
-  },
   { title: 'J. Cole — Love Yourz', files: ['music/j-cole-love-yourz-poster'] },
   { title: 'How I Met Your Mother — Whatever you do in this life, it’s not legendary unless your friends are there to see it', files: ['screen/himym-gang-nothing-is-legendary-unless-your-friends-see-it'] },
   { title: 'René Magritte — The Son of Man', files: ['art/magritte-the-son-of-man-1964'] },

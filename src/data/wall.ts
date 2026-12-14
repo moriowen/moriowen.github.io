@@ -21,6 +21,7 @@ export const wall: WallItem[] = [
   { title: 'Fight Club — It’s only after we’ve lost everything that we’re free to do anything', files: ['screen/fight-club-only-after-weve-lost-everything'] },
   { title: 'Fight Club — We work jobs that we hate, to buy things we don’t need, to impress people we don’t like', files: ['screen/fight-club-we-work-jobs-we-hate'] },
   { title: 'Doraemon — Nobita and his grandmother', files: ['screen/doraemon-nobita-and-grandmother'] },
+  { title: 'Kung Fu Panda — The secret ingredient is… nothing', files: ['screen/kung-fu-panda-mr-ping-secret-ingredient-is-nothing'] },
   { title: 'René Magritte — The Son of Man', files: ['art/magritte-the-son-of-man-1964'] },
   { title: 'Hand reaching a hand of fire', files: ['art/human-hand-reaching-hand-of-fire-painting'] },
   { title: 'Mujhe woh ishara hi nahi mila', files: ['memes/shinchan-mujhe-woh-ishara-hi-nahi-mila'] },

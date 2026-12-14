@@ -28,4 +28,5 @@ export const wall: WallItem[] = [
   { title: 'Mark Leidner — Having “Having a Coke with You” with You', files: ['poems/mark-leidner-having-having-a-coke-with-you-with-you'] },
   { title: 'excuses', files: ['poems/excuses-poem'] },
   { title: 'Memento mori', files: ['philosophy/memento-mori-skeleton-and-human-hand'] },
+  { title: 'Macro patience, micro speed', files: ['philosophy/gary-vaynerchuk-macro-patience-micro-speed'] },
 ];

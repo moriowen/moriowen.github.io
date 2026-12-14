@@ -19,6 +19,7 @@ export const wall: WallItem[] = [
   { title: 'J. Cole — Love Yourz', files: ['music/j-cole-love-yourz-poster'] },
   { title: 'How I Met Your Mother — Whatever you do in this life, it’s not legendary unless your friends are there to see it', files: ['screen/himym-gang-nothing-is-legendary-unless-your-friends-see-it'] },
   { title: 'Fight Club — It’s only after we’ve lost everything that we’re free to do anything', files: ['screen/fight-club-only-after-weve-lost-everything'] },
+  { title: 'Fight Club — We work jobs that we hate, to buy things we don’t need, to impress people we don’t like', files: ['screen/fight-club-we-work-jobs-we-hate'] },
   { title: 'Doraemon — Nobita and his grandmother', files: ['screen/doraemon-nobita-and-grandmother'] },
   { title: 'René Magritte — The Son of Man', files: ['art/magritte-the-son-of-man-1964'] },
   { title: 'Hand reaching a hand of fire', files: ['art/human-hand-reaching-hand-of-fire-painting'] },

@@ -28,14 +28,7 @@ export const wall: WallItem[] = [
     ],
   },
   { title: 'The trolley problem', files: ['philosophy/trolley-problem-diagram'] },
-  {
-    title: 'Utopia',
-    files: [
-      'music/utopia-travis-scott-album-cover-2023--option-1',
-      'screen/utopia-channel-4-series-poster-2013--option-2',
-      'screen/utopia-amazon-series-poster-2020--option-3',
-    ],
-  },
+  { title: 'Travis Scott — UTOPIA', files: ['music/travis-scott-utopia-album-cover-2023'] },
   {
     title: 'Hunter × Hunter',
     files: [

@@ -29,14 +29,7 @@ export const wall: WallItem[] = [
   },
   { title: 'The trolley problem', files: ['philosophy/trolley-problem-diagram'] },
   { title: 'Travis Scott — UTOPIA', files: ['music/travis-scott-utopia-album-cover-2023'] },
-  {
-    title: 'Hunter × Hunter',
-    files: [
-      'screen/hunter-x-hunter-vol-01-cover-gon--option-1',
-      'screen/hunter-x-hunter-vol-10-cover-phantom-troupe--option-2',
-      'screen/hunter-x-hunter-vol-26-cover-chimera-ant-arc--option-3',
-    ],
-  },
+  { title: 'Hunter × Hunter', files: ['screen/hunter-x-hunter-gon-and-killua-dodgeball-art'] },
   {
     title: 'Karm karo, fal ki chinta mat karo',
     files: [

@@ -15,6 +15,7 @@ export const links = [
   { label: 'GitHub', href: 'https://github.com/moriowen' },
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/atharva-mohite/' },
   { label: 'Scholar', href: 'https://scholar.google.com/citations?hl=en&user=wMiMf_wAAAAJ' },
+  { label: 'Wall', href: '/wall/' },
 ];
 
 // Header lines under the name. The long version is src/content/pages/about.md.

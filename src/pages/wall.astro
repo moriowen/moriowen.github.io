@@ -1,0 +1,46 @@
+---
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import Base from '../layouts/Base.astro';
+import { site } from '../data/site';
+import { wall } from '../data/wall';
+
+const assets = import.meta.glob<{ default: ImageMetadata }>('../assets/wall/**/*.jpg', { eager: true });
+
+const pins = wall.flatMap((item) =>
+  item.files.map((file, i) => {
+    const src = assets[`../assets/wall/${file}.jpg`]?.default;
+    if (!src) throw new Error(`src/data/wall.ts: missing src/assets/wall/${file}.jpg`);
+    const option = item.files.length > 1 ? `Option ${i + 1} of ${item.files.length}` : undefined;
+    return { src, title: item.title, option };
+  })
+);
+---
+
+<Base title={`Wall - ${site.name}`} description="Small prints for my room." wide>
+  <h1 class="name">Wall</h1>
+  <p class="blurb">
+    Small prints for my room: photographs, art, memes, and lines I keep coming back to. Where I have
+    not picked one version yet, every option is up.
+  </p>
+
+  <div class="pinboard">
+    {
+      pins.map((p) => (
+        <figure class="pin">
+          <Image
+            src={p.src}
+            alt={p.option ? `${p.title}, ${p.option.toLowerCase()}` : p.title}
+            widths={[400, 800]}
+            sizes="(max-width: 40rem) 50vw, 20rem"
+            loading="lazy"
+          />
+          <figcaption>
+            {p.title}
+            {p.option && <span class="pin-option">{p.option}</span>}
+          </figcaption>
+        </figure>
+      ))
+    }
+  </div>
+</Base>

@@ -6,9 +6,10 @@ import Nav from '../components/Nav.astro';
 interface Props {
   title?: string;
   description?: string;
+  wide?: boolean;
 }
 
-const { title = site.title, description = site.description } = Astro.props;
+const { title = site.title, description = site.description, wide = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 ---
 
@@ -36,7 +37,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     />
   </head>
   <body>
-    <main class="wrap">
+    <main class:list={["wrap", { "wrap-wide": wide }]}>
       <Nav />
       <slot />
     </main>

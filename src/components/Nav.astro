@@ -18,6 +18,9 @@ const home = path === '/';
             {s.title}
           </a>
         ))}
+        <a href="/wall/" aria-current={path.startsWith('/wall') ? 'page' : undefined}>
+          Wall
+        </a>
       </span>
     </nav>
   )

@@ -51,6 +51,11 @@ index: a work grid for projects (and "Selected work"), an author list for public
 for everything else. Bullets and role detail appear only on an entry's own page. `roles` exists for
 one employer with several stints.
 
+`/wall/` (`src/pages/wall.astro`) is outside the section system: a masonry of room prints. Items
+are listed in `src/data/wall.ts`; images are web copies in `src/assets/wall/`, written by
+`sync-to-website.sh` in the local `~/Pictures/Room Personalization` folder, which holds the
+originals and `collection.md`. Nav links to it by hand, and `wide` on `Base` widens the column.
+
 Other pieces: `src/data/site.ts` (name, description, header links, tagline), `src/layouts/Base.astro`
 (head, meta, and the `Nav`), `src/styles/global.css` (the only stylesheet, palette as CSS variables
 at the top, inlined at build time via `inlineStylesheets: 'always'`).

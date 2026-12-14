@@ -24,6 +24,7 @@ export const wall: WallItem[] = [
   { title: 'How long does it take for a Happy Meal to kick in?', files: ['memes/how-long-does-it-take-for-a-happy-meal-to-kick-in'] },
   { title: 'Wake up superstar, capitalism demands your sacrifice', files: ['memes/cat-wake-up-superstar-capitalism-demands-your-sacrifice'] },
   { title: 'Was what we had real or cake', files: ['memes/was-what-we-had-real-or-cake'] },
+  { title: 'Let it ride', files: ['memes/roy-let-it-ride'] },
   { title: 'Mark Leidner — Having “Having a Coke with You” with You', files: ['poems/mark-leidner-having-having-a-coke-with-you-with-you'] },
   { title: 'excuses', files: ['poems/excuses-poem'] },
   { title: 'Memento mori', files: ['philosophy/memento-mori-skeleton-and-human-hand'] },

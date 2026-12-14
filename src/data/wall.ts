@@ -22,6 +22,7 @@ export const wall: WallItem[] = [
   { title: 'Fight Club — We work jobs that we hate, to buy things we don’t need, to impress people we don’t like', files: ['screen/fight-club-we-work-jobs-we-hate'] },
   { title: 'Doraemon — Nobita and his grandmother', files: ['screen/doraemon-nobita-and-grandmother'] },
   { title: 'Kung Fu Panda — There is no secret ingredient. To make something special, you just have to believe it’s special', files: ['screen/kung-fu-panda-there-is-no-secret-ingredient'] },
+  { title: 'The most we want is what the most we can’t have', files: ['screen/the-most-we-want-is-what-we-cant-have'] },
   { title: 'René Magritte — The Son of Man', files: ['art/magritte-the-son-of-man-1964'] },
   { title: 'Hand reaching a hand of fire', files: ['art/human-hand-reaching-hand-of-fire-painting'] },
   { title: 'Mujhe woh ishara hi nahi mila', files: ['memes/shinchan-mujhe-woh-ishara-hi-nahi-mila'] },
@@ -34,4 +35,5 @@ export const wall: WallItem[] = [
   { title: 'excuses', files: ['poems/excuses-poem'] },
   { title: 'Memento mori', files: ['philosophy/memento-mori-skeleton-and-human-hand'] },
   { title: 'Macro patience, micro speed', files: ['philosophy/gary-vaynerchuk-macro-patience-micro-speed'] },
+  { title: 'Jordan Peterson — Tell the truth. Clean your room.', files: ['philosophy/jordan-peterson-rules-clean-your-room'] },
 ];

@@ -12,21 +12,7 @@ export interface WallItem {
 export const wall: WallItem[] = [
   { title: "Muhammad Ali — What's my name?", files: ['sports/muhammad-ali-whats-my-name-over-liston-1965'] },
   { title: 'Dustin Poirier vs. Michael Chandler, UFC 281', files: ['sports/poirier-vs-chandler-ufc281-punch-exchange'] },
-  {
-    title: 'The horrors persist, but so do I',
-    files: [
-      'memes/the-horrors-persist-but-so-do-i-guinea-pig--option-1',
-      'memes/the-horrors-persist-but-so-do-i-knight-helmet--option-2',
-    ],
-  },
-  {
-    title: 'Are ya winning, son?',
-    files: [
-      'memes/are-ya-winning-son-dad-at-door--option-1',
-      'memes/are-ya-winning-son-reverse-are-you-winning-dad--option-2',
-      'memes/are-ya-winning-son-are-ya-hired-son--option-3',
-    ],
-  },
+  { title: 'The horrors persist, but so do I', files: ['memes/the-horrors-persist-but-so-do-i-guinea-pig'] },
   { title: 'The trolley problem', files: ['philosophy/trolley-problem-diagram'] },
   { title: 'Travis Scott — UTOPIA', files: ['music/travis-scott-utopia-album-cover-2023'] },
   { title: 'Hunter × Hunter', files: ['screen/hunter-x-hunter-gon-and-killua-dodgeball-art'] },
@@ -39,6 +25,7 @@ export const wall: WallItem[] = [
     ],
   },
   { title: 'J. Cole — Love Yourz', files: ['music/j-cole-love-yourz-2014-forest-hills-drive-cover'] },
+  { title: 'How I Met Your Mother — Whatever you do in this life, it’s not legendary unless your friends are there to see it', files: ['screen/himym-barney-nothing-is-legendary-unless-your-friends-see-it'] },
   { title: 'René Magritte — The Son of Man', files: ['art/magritte-the-son-of-man-1964'] },
   { title: 'Mujhe woh ishara hi nahi mila', files: ['memes/shinchan-mujhe-woh-ishara-hi-nahi-mila'] },
   { title: "It's the season of giving, so I'm giving up", files: ['memes/sonic-season-of-giving-so-im-giving-up'] },

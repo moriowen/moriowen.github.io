@@ -41,5 +41,6 @@ export const wall: WallItem[] = [
   { title: 'J. Cole — Love Yourz', files: ['music/j-cole-love-yourz-2014-forest-hills-drive-cover'] },
   { title: 'René Magritte — The Son of Man', files: ['art/magritte-the-son-of-man-1964'] },
   { title: 'Mujhe woh ishara hi nahi mila', files: ['memes/shinchan-mujhe-woh-ishara-hi-nahi-mila'] },
+  { title: "It's the season of giving, so I'm giving up", files: ['memes/sonic-season-of-giving-so-im-giving-up'] },
   { title: 'Memento mori', files: ['philosophy/memento-mori-skeleton-and-human-hand'] },
 ];

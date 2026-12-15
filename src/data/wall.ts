@@ -13,7 +13,7 @@ export const wall: WallItem[] = [
   { title: "Muhammad Ali — What's my name?", files: ['sports/muhammad-ali-whats-my-name-over-liston-1965'] },
   { title: 'Dustin Poirier vs. Michael Chandler, UFC 281', files: ['sports/poirier-vs-chandler-ufc281-punch-exchange'] },
   { title: 'The horrors persist, but so do I', files: ['memes/the-horrors-persist-but-so-do-i-guinea-pig'] },
-  { title: 'The trolley problem', files: ['philosophy/trolley-problem-diagram'] },
+  { title: 'The trolley problem: are ya winning, son?', files: ['memes/trolley-problem-are-ya-winning-son'] },
   { title: 'Travis Scott — UTOPIA', files: ['music/travis-scott-utopia-album-cover-2023'] },
   { title: 'Hunter × Hunter', files: ['screen/hunter-x-hunter-gon-and-killua-dodgeball-art'] },
   { title: 'J. Cole — Love Yourz', files: ['music/j-cole-love-yourz-poster'] },

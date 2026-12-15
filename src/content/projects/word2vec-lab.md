@@ -1,4 +1,5 @@
 ---
+draft: true
 title: Word2Vec Lab
 meta: PyTorch, gensim, Python
 featured: false

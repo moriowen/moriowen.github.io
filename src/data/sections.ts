@@ -1,14 +1,19 @@
 // Order here is the order sections appear on the overview page.
 export const sections = [
   {
+    slug: 'projects',
+    title: 'Projects',
+    blurb: 'Things built outside of work, usually because something was annoying.',
+  },
+  {
     slug: 'experience',
     title: 'Experience',
     blurb: 'Where I have worked and what I actually built there.',
   },
   {
-    slug: 'projects',
-    title: 'Projects',
-    blurb: 'Things built outside of work, usually because something was annoying.',
+    slug: 'education',
+    title: 'Education',
+    blurb: 'Degrees, coursework, and what I went there to learn.',
   },
   {
     slug: 'publications',
@@ -17,11 +22,6 @@ export const sections = [
       'Four undergraduate papers. The arc runs from detecting a license plate in a single frame, ' +
       'through surveying how vehicles perceive the world, to asking a long surveillance video a ' +
       'question in plain English.',
-  },
-  {
-    slug: 'education',
-    title: 'Education',
-    blurb: 'Degrees, coursework, and what I went there to learn.',
   },
 ] as const;
 

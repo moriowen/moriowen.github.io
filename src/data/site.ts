@@ -5,7 +5,7 @@ export const site = {
   name: 'Atharva Mohite',
   title: 'Atharva Mohite',
   description:
-    'Atharva Mohite - software engineer working on distributed systems and machine learning. MS CS student at Georgia Tech.',
+    'Atharva Mohite. Software engineer working on LLM serving systems. MS CS at Georgia Tech, previously JP Morgan Chase.',
   location: 'Atlanta, GA',
 };
 
@@ -15,14 +15,12 @@ export const links = [
   { label: 'GitHub', href: 'https://github.com/moriowen' },
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/atharva-mohite/' },
   { label: 'Scholar', href: 'https://scholar.google.com/citations?hl=en&user=wMiMf_wAAAAJ' },
-  { label: 'Wall', href: '/wall/' },
 ];
 
 // Header lines under the name. The long version is src/content/pages/about.md.
 export const tagline = [
-  `MS CS at Georgia Tech 🐝, specializing in Machine Learning, after working on
-   distributed systems at JP Morgan Chase. Lately tinkering with ML systems and local LLMs.`,
-  `Away from a keyboard: boxing, playing pool, lifting, running, and writing.
-   Collecting places to go and poems worth rereading.`,
+  `I work on LLM serving, mostly the KV cache: reusing it across requests, compressing it, and
+   measuring what that costs in answer quality. MS CS at Georgia Tech 🐝, after three years
+   building distributed backend systems at JP Morgan Chase.`,
 ];
 

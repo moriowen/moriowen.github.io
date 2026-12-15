@@ -17,6 +17,10 @@ const live = await Promise.all(
 // Selected work pulls featured entries from every section, in section order.
 const featured = live.flatMap((s) => s.entries.filter((e) => e.data.featured));
 
+// "More projects" only when the projects page lists something Selected work does not.
+const moreProjects =
+  live.find((s) => s.slug === 'projects')?.entries.some((e) => !e.data.featured) ?? false;
+
 // Below it, a featured entry is not repeated, except in publications, which
 // stay a complete list. Projects are not listed again: "Selected work" links
 // to the full projects page instead. A section left empty is skipped.
@@ -61,7 +65,7 @@ const year = new Date().getFullYear();
       <section id="work">
         <h2>Selected work</h2>
         <EntryList kind="work" entries={featured} />
-        <p class="more"><a href="/projects/">More projects</a></p>
+        {moreProjects && <p class="more"><a href="/projects/">More projects</a></p>}
       </section>
     )
   }

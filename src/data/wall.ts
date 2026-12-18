@@ -29,6 +29,7 @@ export const wall: WallItem[] = [
   { title: 'I wonder if the sad I’d be without you would be less than the sad I get from being with you', files: ['screen/i-wonder-if-the-sad-id-be-without-you'] },
   { title: 'Dinner by the newspaper wall', files: ['screen/dinner-by-the-newspaper-wall-still'] },
   { title: 'Jeffrey Pang — My Life Long Dream To Own A Porsche 911', files: ['screen/jeffrey-pang-porsche-911-youtube-card-with-title'] },
+  { title: '200 million eggs. No effort is wasted.', files: ['screen/200-million-eggs-no-effort-is-wasted'] },
   { title: 'René Magritte — The Son of Man', files: ['art/magritte-the-son-of-man-1964'] },
   { title: 'Hand reaching a hand of fire', files: ['art/human-hand-reaching-hand-of-fire-painting'] },
   { title: 'Mujhe woh ishara hi nahi mila', files: ['memes/shinchan-mujhe-woh-ishara-hi-nahi-mila'] },

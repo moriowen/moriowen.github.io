@@ -18,7 +18,7 @@ export const wall: WallItem[] = [
   { title: 'Hunter × Hunter', files: ['screen/hunter-x-hunter-gon-and-killua-dodgeball-art'] },
   { title: 'Attack on Titan — Erwin: “Advance!”', files: ['screen/attack-on-titan-erwin-advance'] },
   { title: 'Attack on Titan — Erwin on a pile of fallen soldiers', files: ['screen/attack-on-titan-erwin-on-pile-of-soldiers'] },
-  { title: 'J. Cole — Love Yourz', files: ['music/j-cole-love-yourz-poster'] },
+  { title: 'J. Cole — Love Yourz', files: ['music/j-cole-love-yourz-rooftop'] },
   { title: 'How I Met Your Mother — Whatever you do in this life, it’s not legendary unless your friends are there to see it', files: ['screen/himym-gang-nothing-is-legendary-unless-your-friends-see-it'] },
   { title: 'Fight Club — It’s only after we’ve lost everything that we’re free to do anything', files: ['screen/fight-club-only-after-weve-lost-everything'] },
   { title: 'Fight Club — We work jobs that we hate, to buy things we don’t need, to impress people we don’t like', files: ['screen/fight-club-we-work-jobs-we-hate'] },
